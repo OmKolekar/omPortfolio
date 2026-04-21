@@ -1,20 +1,20 @@
 {
   "files": {
-    "main.css": "/portfolio-website/static/css/main.0cb96e1f.css",
-    "main.js": "/portfolio-website/static/js/main.f22c73f3.js",
-    "static/media/about.png": "/portfolio-website/static/media/about.ce1aa40f557fe96738b4.png",
-    "static/media/portfolio-img2.png": "/portfolio-website/static/media/portfolio-img2.d80e3fc7e2231cffbbd7.png",
-    "static/media/portfolio-img3.png": "/portfolio-website/static/media/portfolio-img3.e2bf250541b961cca642.png",
-    "static/media/avatar.png": "/portfolio-website/static/media/avatar.0dc3a7378b4058de9b17.png",
-    "static/media/site-bg.jpg": "/portfolio-website/static/media/site-bg.54724d703024833ef9c6.jpg",
-    "static/media/portfolio-img1.png": "/portfolio-website/static/media/portfolio-img1.65b23e5c313b18600f24.png",
-    "static/media/logo.svg": "/portfolio-website/static/media/logo.f9616a78390d94ac1c34daa15c4c40ec.svg",
-    "index.html": "/portfolio-website/index.html",
-    "main.0cb96e1f.css.map": "/portfolio-website/static/css/main.0cb96e1f.css.map",
-    "main.f22c73f3.js.map": "/portfolio-website/static/js/main.f22c73f3.js.map"
+    "main.css": "/omPortfolio/static/css/main.d9a311fd.css",
+    "main.js": "/omPortfolio/static/js/main.896b802c.js",
+    "static/media/about.png": "/omPortfolio/static/media/about.ce1aa40f557fe96738b4.png",
+    "static/media/portfolio-img2.png": "/omPortfolio/static/media/portfolio-img2.d80e3fc7e2231cffbbd7.png",
+    "static/media/portfolio-img3.png": "/omPortfolio/static/media/portfolio-img3.e2bf250541b961cca642.png",
+    "static/media/avatar.png": "/omPortfolio/static/media/avatar.0dc3a7378b4058de9b17.png",
+    "static/media/site-bg.jpg": "/omPortfolio/static/media/site-bg.54724d703024833ef9c6.jpg",
+    "static/media/portfolio-img1.png": "/omPortfolio/static/media/portfolio-img1.65b23e5c313b18600f24.png",
+    "static/media/logo.svg": "/omPortfolio/static/media/logo.f9616a78390d94ac1c34daa15c4c40ec.svg",
+    "index.html": "/omPortfolio/index.html",
+    "main.d9a311fd.css.map": "/omPortfolio/static/css/main.d9a311fd.css.map",
+    "main.896b802c.js.map": "/omPortfolio/static/js/main.896b802c.js.map"
   },
   "entrypoints": [
-    "static/css/main.0cb96e1f.css",
-    "static/js/main.f22c73f3.js"
+    "static/css/main.d9a311fd.css",
+    "static/js/main.896b802c.js"
   ]
 }
